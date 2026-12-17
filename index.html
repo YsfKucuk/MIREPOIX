@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=12" />
+    <link rel="stylesheet" href="styles.css?v=15" />
   </head>
   <body>
     <header class="site-header">
@@ -24,6 +24,17 @@
         <div class="hero-content reveal"><p class="eyebrow">Mirepoix</p><h1 id="hero-title">Lounge<br />&amp; Bar</h1><a class="hero-link" href="#food" data-i18n="explore">Explore the menu</a></div>
       </section>
 
+      <section class="video-section intro-video-section" id="video" aria-labelledby="video-title">
+        <div class="video-heading reveal"><div><p class="eyebrow" data-i18n="atmosphere">Mirepoix atmosphere</p><h2 id="video-title" data-i18n="videoTitle">See the room.<br />Feel the moment.</h2></div><p class="eyebrow" data-i18n="behind">Behind the scenes</p></div>
+        <div class="video-player">
+          <video class="intro-video" autoplay muted loop playsinline preload="auto" poster="assets/mirepoix-girls-back.png">
+          <source src="assets/WhatsApp Video 2026-12-15 at 23.10.44.mp4" type="video/mp4" />
+          Your browser does not support video playback.
+          </video>
+          <button class="mute-toggle" type="button" aria-label="Videonun sesini aç" aria-pressed="false">Sound off</button>
+        </div>
+      </section>
+
       <section class="spotlight reveal" aria-labelledby="spotlight-title"><div class="spotlight-copy"><p class="eyebrow" data-i18n="spotlightEyebrow">Tonight's recommendation</p><h2 id="spotlight-title">Mirepoix Martini</h2><p data-i18n="spotlightText">Gin, dry vermouth and sautéed onion salt - a signature pour made for slow evenings.</p><a href="#drinks" data-i18n="viewCocktails">View signature cocktails</a></div><img src="assets/mirepoix-martini.png" alt="Mirepoix Martini" /></section>
 
       <section class="menu-page food-page" id="food">
@@ -36,21 +47,16 @@
         <div id="drinksMenu"></div>
       </section>
 
-      <section class="video-section" id="video" aria-labelledby="video-title">
-        <div class="video-heading reveal"><div><p class="eyebrow" data-i18n="atmosphere">Mirepoix atmosphere</p><h2 id="video-title" data-i18n="videoTitle">See the room.<br />Feel the moment.</h2></div><p class="eyebrow" data-i18n="behind">Behind the scenes</p></div>
-        <div class="video-player">
-          <video class="intro-video" autoplay muted loop playsinline preload="auto" poster="assets/mirepoix-girls-back.png">
-          <source src="assets/WhatsApp Video 2026-12-15 at 23.10.44.mp4" type="video/mp4" />
-          Your browser does not support video playback.
-          </video>
-          <button class="mute-toggle" type="button" aria-label="Videonun sesini aç" aria-pressed="false">Sound off</button>
-        </div>
-      </section>
-
       <section class="team-section reveal" id="team" aria-labelledby="team-title"><p class="eyebrow" data-i18n="teamEyebrow">The team behind the presentation</p><h2 id="team-title" data-i18n="prepared">Prepared by</h2><div class="team-list"><article><strong>İrem Sena Kara</strong><span>88230033</span></article><article><strong>Zeynep Eslem Şimşek</strong><span>88230009</span></article><article><strong>Arefe Aleyna Memiş</strong><span>25240718</span></article></div></section>
 
       <section class="story reveal" id="story"><img class="story-visual" src="assets/mirepoix-girls-back.png" alt="Mirepoix'in üç figürü" /><div class="story-copy"><p class="eyebrow" data-i18n="storyEyebrow">The name behind the menu</p><h2 data-i18n="storyTitle">The aromatic base of French cooking.</h2><p data-i18n="storyText">Onion, carrot and celery, slowly softened together. The starting point for soups, sauces and braises - and the inspiration behind Mirepoix.</p><p class="thank-you" data-i18n="thankYou">Thank you for joining us.</p></div></section>
     </main>
+
+    <section class="course-credit" aria-label="Course information">
+      <p>Ankara Medipol University</p>
+      <p>GMS211565 — Menu Planning and Management</p>
+      <p>Lecturer: Sadık Can Gazelci</p>
+    </section>
 
     <footer>MIREPOIX · LOUNGE &amp; BAR</footer>
     <script src="script.js"></script>
